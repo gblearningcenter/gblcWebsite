@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gblearningcenter.org/sitemap.xml
