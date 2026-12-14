@@ -49,3 +49,9 @@
 .related-programs a span{font-size:14px;color:var(--muted)}
 @media(max-width:1050px){.programs .program-link>a{justify-content:flex-start}.subheader-inner{flex-wrap:wrap}.program-overview{grid-template-columns:1fr}.program-figure{max-width:800px}}
 @media(max-width:680px){.subheader-inner{gap:14px}.site-nav{gap:4px 18px;font-size:14px}.subheader .brand{margin:0}.program-hero{padding:28px 0 34px}.program-body{padding-top:28px;padding-bottom:30px}.learning-grid,.related-programs>div{grid-template-columns:1fr}.programs .program-link>a{gap:10px;padding:12px 8px;min-height:102px}.program-details{padding:20px}.footer-links{margin-top:8px}.program-hero .actions .button{flex:1 1 190px}}
+
+/* Directions links */
+.directions-link{text-decoration:underline;text-underline-offset:3px;font-weight:700;display:inline-block}
+.program-details .directions-link{color:var(--burgundy)}
+.footer .directions-row{margin-top:5px}
+.footer .directions-link{margin-top:0}
