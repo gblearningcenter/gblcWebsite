@@ -56,3 +56,15 @@
 .program-details .directions-link{color:var(--burgundy)}
 .footer .directions-row{margin-top:5px}
 .footer .directions-link{margin-top:0}
+
+.hero-belief{max-width:52ch;margin-top:16px;font-size:clamp(16px,1.2vw,18px)}
+.policy-link{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;color:var(--gold);font-size:16px;font-weight:700;text-underline-offset:.2em}
+.policy-link:hover{color:white}
+.policy-notice{padding-bottom:clamp(20px,3vw,40px);scroll-margin-top:12px}
+.policy-notice:focus-visible{outline:none}
+.policy-notice:focus-visible .policy-panel{outline:3px solid var(--burgundy);outline-offset:4px}
+.policy-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.35fr);gap:clamp(20px,3vw,48px);align-items:start;padding:clamp(20px,2.8vw,40px);border:1px solid #e8c98a;border-left:5px solid var(--burgundy);border-radius:12px;background:#fff2d7}
+.policy-label{margin-bottom:8px;color:var(--burgundy);font-size:14px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.policy-panel h2{font-size:clamp(22px,2vw,32px);line-height:1.1}
+.policy-text{max-width:75ch;font-size:clamp(16px,1.35vw,18px);line-height:1.55}
+@media(max-width:760px){.policy-panel{grid-template-columns:1fr;gap:14px}}
